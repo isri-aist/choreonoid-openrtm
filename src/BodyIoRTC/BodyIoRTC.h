@@ -8,8 +8,8 @@
 
 #include <cnoid/Body>
 #include <cnoid/ControllerIO>
-#include <rtm/Manager.h>
 #include <rtm/DataFlowComponentBase.h>
+#include <rtm/Manager.h>
 #include "exportdecl.h"
 
 namespace cnoid {

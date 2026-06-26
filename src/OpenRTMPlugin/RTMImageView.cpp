@@ -3,13 +3,10 @@
 */
 
 #include "RTMImageView.h"
-#include "OpenRTMUtil.h"
 #include <cnoid/ImageWidget>
 #include <cnoid/ViewManager>
 #include <cnoid/LazyCaller>
 #include <cnoid/CorbaUtil>
-#include <rtm/idl/BasicDataTypeSkel.h>
-#include <rtm/DataFlowComponentBase.h>
 
 #ifdef USE_BUILTIN_CAMERA_IMAGE_IDL
 # include "deprecated/corba/CameraImage.hh"
@@ -20,6 +17,9 @@
   # include <rtm/idl/CameraCommonInterface.hh>
   #endif
 #endif
+#include <rtm/idl/BasicDataTypeSkel.h>
+#include <rtm/DataFlowComponentBase.h>
+#include "OpenRTMUtil.h"
 #include <rtm/DataInPort.h>
 
 #include <QBoxLayout>

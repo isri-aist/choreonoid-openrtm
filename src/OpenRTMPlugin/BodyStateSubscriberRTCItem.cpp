@@ -3,8 +3,18 @@
    \author Shin'ichiro Nakaoka
 */
 
+#ifdef USE_BUILTIN_CAMERA_IMAGE_IDL
+# include "deprecated/corba/CameraImage.hh"
+#else
+  #if defined(OPENRTM_VERSION11)
+  # include <rtm/ext/CameraCommonInterface.hh>
+  #else
+  # include <rtm/idl/CameraCommonInterface.hh>
+  #endif
+#endif
+
+#include <cnoid/corba/PointCloud.hh>
 #include "BodyStateSubscriberRTCItem.h"
-#include "OpenRTMUtil.h"
 #include <rtm/idl/InterfaceDataTypes.hh>
 #include <rtm/DataFlowComponentBase.h>
 #include <cnoid/BodyItem>
@@ -16,20 +26,10 @@
 #include <cnoid/Config>
 #include <cnoid/MessageView>
 #include <cnoid/LazyCaller>
-#include <cnoid/corba/PointCloud.hh>
 #include <fmt/format.h>
 #include <mutex>
 
-#ifdef USE_BUILTIN_CAMERA_IMAGE_IDL
-# include "deprecated/corba/CameraImage.hh"
-#else
-  #if defined(OPENRTM_VERSION11)
-  # include <rtm/ext/CameraCommonInterface.hh>
-  #else
-  # include <rtm/idl/CameraCommonInterface.hh>
-  #endif
-#endif
-
+#include "OpenRTMUtil.h"
 #include <rtm/DataInPort.h>
 
 #if defined(_WIN32) && defined(ERROR)

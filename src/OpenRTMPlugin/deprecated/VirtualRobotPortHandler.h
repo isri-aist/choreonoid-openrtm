@@ -6,7 +6,6 @@
 #ifndef CNOID_OPENRTM_PLUGIN_VIRTUAL_ROBOT_PORT_HANDLER_H
 #define CNOID_OPENRTM_PLUGIN_VIRTUAL_ROBOT_PORT_HANDLER_H
 
-#include "BridgeConf.h"
 #include <cnoid/Body>
 #include <cnoid/BasicSensors>
 #include <cnoid/Camera>
@@ -20,6 +19,7 @@
 #include <rtm/OutPort.h>
 #include <rtm/InPort.h>
 #include <mutex>
+#include "BridgeConf.h"
 
 namespace cnoid {
 

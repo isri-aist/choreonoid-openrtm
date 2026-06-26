@@ -8,9 +8,9 @@
 
 #include "VirtualRobotPortHandler.h"
 #include <cnoid/Body>
+#include <rtm/DataFlowComponentBase.h>
 #include <rtm/RTObject.h>
 #include <rtm/Manager.h>
-#include <rtm/DataFlowComponentBase.h>
 #include <set>
 #include <string>
 
